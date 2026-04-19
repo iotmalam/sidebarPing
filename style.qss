@@ -1,0 +1,503 @@
+/*= Style for mainwindow START
+  ==================================================== */
+	#MainWindow {
+		background-color: #fff;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for button to change menu style START
+  ==================================================== */
+	#change_btn {
+		padding: 5px;
+		border: none;
+		width: 30px;
+		height: 30px;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for header widget START
+  ==================================================== */
+	#widget {
+	  background-color: #25253a;
+    border-bottom: 1px solid #4da3ff;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for menu with icon only START
+  ==================================================== */
+  	/* style for widget */
+	#icon_only_widget {
+		background-color: #313a46;
+		width:50px;
+	}
+
+    /* style for QPushButton and QLabel */
+	#icon_only_widget QPushButton, QLabel {
+		height:50px;
+		border:none;
+		/* border-bottom: 1px solid #b0b0b0; */
+	}
+
+	#icon_only_widget QPushButton:hover {
+		background-color: rgba( 86, 101, 115, 0.5);
+	}
+
+	/* style for logo image */
+	#logo_label_1 {
+		padding: 5px
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for menu with icon and text START
+  ==================================================== */
+	/* style for widget */
+	#full_menu_widget {
+		background-color: #313a46;
+	}
+
+	/* style for QPushButton */
+	#full_menu_widget QPushButton {
+		border:none;
+		border-radius: 3px;
+		text-align: left;
+		padding: 8px 0 8px 15px;
+		color: #788596;
+	}
+
+	#full_menu_widget QPushButton:hover {
+		background-color: rgba( 86, 101, 115, 0.5);
+		border:none;
+		border-radius: 3px;
+		text-align: left;
+		padding: 8px 0 8px 15px;
+		color: #ffffff;
+	}
+
+	#full_menu_widget QPushButton:checked {
+		color: #fff;
+	}
+
+	/* style for logo image */
+	#logo_label_2 {
+		padding: 5px;
+		color: #fff;
+	}
+
+	/* style for APP title */
+	#logo_label_3 {
+		padding-right: 10px;
+		color: #fff;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for search button START
+  ==================================================== */
+	#search_btn {
+		border: none;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for search input START
+  ==================================================== */
+	#search_input {
+		border: none;
+		padding: 5px 10px;
+	}
+
+	#search_input:focus {
+		background-color: #70B9FE;
+	}
+/*= END
+  ==================================================== */
+
+/*= Style for user information button START
+  ==================================================== */
+	#user_btn {
+		border: none;
+	}
+/*= END
+  ==================================================== */
+
+  /* =========================================
+   DASHBOARD STYLE
+========================================= */
+
+/* ===== Dashboard Style ===== */
+
+/* TITLE */
+#dashboard_title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* INPUT BOX */
+#dashboard_input {
+    background-color: #f8f9fa;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* OUTPUT BOX */
+#dashboard_output {
+    background-color: #ffffff;
+    border: 2px solid #4da3ff;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* BUTTON GENERAL */
+QPushButton {
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+/* CONVERT BUTTON */
+#convert_btn {
+    background-color: #3b71ca;
+}
+
+#convert_btn:hover {
+    background-color: #2e5da6;
+}
+
+/* CLEAR BUTTON */
+#clear_btn {
+    background-color: #d9534f;
+}
+
+#clear_btn:hover {
+    background-color: #b5403c;
+}
+
+#page_2 {
+    background-color: #1e1e2f;
+}
+
+#dashboard_title {
+    color: #ffffff;
+}
+
+#dashboard_input, #dashboard_output {
+    background-color: #2b2b3c;
+    color: white;
+    border: 1px solid #3a3a55;
+}
+
+/* ================= MASTER DEVICE PAGE ================= */
+
+#page {
+    background-color: #1e1e2f;
+}
+
+/* ================= SEARCH ================= */
+
+#search_input {
+    background-color: #252537;
+    border: 1px solid #3f3f5c;
+    border-radius: 10px;
+    padding: 8px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+#search_input:focus {
+    border: 1px solid #4da3ff;
+}
+
+/* ================= FORM INPUT ================= */
+
+#input_device,
+#input_distrik,
+#input_ip,
+#input_unit,
+#input_power {
+    background-color: #252537;
+    border: 1px solid #3f3f5c;
+    border-radius: 8px;
+    padding: 6px;
+    color: #ffffff;
+}
+
+QLineEdit:focus {
+    border: 1px solid #4da3ff;
+}
+
+/* ================= TABLE ================= */
+
+#master_table {
+    background-color: #252537;
+    color: #ffffff;
+    border: 1px solid #3f3f5c;
+    gridline-color: #3f3f5c;
+    selection-background-color: #4da3ff;
+    selection-color: #252537;
+}
+
+/* Header */
+QHeaderView::section {
+    background-color: #313a46;
+    color: #ffffff;
+    padding: 6px;
+    border: none;
+}
+
+/* Alternating row */
+QTableWidget::item {
+    padding: 5px;
+}
+
+QTableWidget::item:selected {
+    background-color: #4da3ff;
+    color: white;
+}
+
+/* Scrollbar */
+QScrollBar:vertical {
+    background: #1e1e2f;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #4da3ff;
+    border-radius: 4px;
+}
+
+/* ================= BUTTON STYLE ================= */
+
+/* Jangan override semua QPushButton global */
+#save_btn,
+#reload_btn {
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+/* SAVE */
+#save_btn {
+    background-color: #3b71ca;
+}
+
+#save_btn:hover {
+    background-color: #2e5da6;
+}
+
+/* RELOAD */
+#reload_btn {
+    background-color: #22a06b;
+}
+
+#reload_btn:hover {
+    background-color: #1a8254;
+}
+/* Delete */
+#delete_btn {
+    background-color:  #d9534f;
+}
+
+#delete_btn:hover {
+    background-color: #b5403c;
+}
+
+QTableCornerButton::section {
+    background-color: #252535;
+    border: 1px solid #3a3a55;
+}
+
+/* =============================== Ping Tools Page (Page 3) ================================ */
+
+/* Background and styling for the Ping Tools page */
+#page_3, #page_4 {
+    background-color: #1e1e2f;  /* Dark background for consistency */
+    color: white;  /* Text color */
+}
+
+/* Title of the Ping Tools page */
+#ping_tools_title, #manyweb_title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4da3ff;  /* Blue font for the title */
+    margin-top: 0px;
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+
+/* Header Labels for Text Areas */
+#ping_tools_label, #manyweb_label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #4da3ff; /* Accent color */
+    margin-bottom: 0px;
+    margin-top: 5px;
+    qproperty-alignment: AlignCenter;
+}
+
+/* Input and Output TextEdits */
+#ping_tools_input, #ping_tools_output, #manyweb_input_area, #manyweb_output_area, #manyweb_url_input {
+    background-color: #252537;
+    border: 2px solid #3f3f5c;
+    border-radius: 8px;
+    padding: 8px;
+    color: #f0f0f0;
+    font-size: 13px;
+    font-family: "Consolas", "Courier New", monospace;
+    selection-background-color: #4da3ff;
+}
+
+#ping_tools_input:focus, #ping_tools_output:focus, #manyweb_input_area:focus, #manyweb_output_area:focus, #manyweb_url_input:focus {
+    border: 2px solid #4da3ff;  /* Blue border on focus */
+}
+
+/* Button for convert and find unit */
+#convert_button, #manyweb_convert_button {
+    background-color: #3b71ca;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#convert_button:hover, #manyweb_convert_button:hover {
+    background-color: #2e5da6;
+}
+
+#convert_button:pressed, #manyweb_convert_button:pressed {
+    background-color: #1a427f;
+}
+
+/* Button for Ping Test */
+#ping_button, #manyweb_open_button {
+    background-color: #22a06b; /* Active green for starting tests */
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    color: white;
+}
+
+#ping_button:hover:!disabled, #manyweb_open_button:hover:!disabled {
+    background-color: #1a8254;
+}
+
+#ping_button:disabled, #manyweb_open_button:disabled {
+    background-color: #555555;
+    color: #999999;
+}
+
+/* Stop Ping Button */
+#stop_ping_btn, #manyweb_stop_button {
+    background-color: #d9534f; /* Red for Stop */
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    color: white;
+}
+
+#stop_ping_btn:hover:!disabled, #manyweb_stop_button:hover:!disabled {
+    background-color: #b5403c;
+}
+
+#stop_ping_btn:disabled, #manyweb_stop_button:disabled {
+    background-color: #555555;
+    color: #999999;
+}
+
+/* Scroll Area for Ping Cards */
+#ping_scroll_area, #manyweb_scroll_area {
+    background-color: transparent;
+    border: none;
+    margin-top: 10px;
+}
+
+#ping_scroll_area QWidget, #manyweb_scroll_area QWidget {
+    background-color: transparent;
+}
+
+/* Card Widget for displaying ping test results */
+#ping_card {
+    background-color: #2b2b3c;
+    border-radius: 8px;
+    border: 1px solid #3f3f5c;
+}
+
+/* State classes for #ping_card */
+#ping_card[pingState="idle"] {
+    background-color: #2b2b3c;
+    border: 1px solid #3f3f5c;
+}
+
+#ping_card[pingState="success"] {
+    background-color: rgba(76, 175, 80, 0.2);  /* Transparent Green */
+    border: 1px solid #4caf50;
+}
+
+#ping_card[pingState="warning"] {
+    background-color: rgba(255, 193, 7, 0.2); /* Transparent Yellow */
+    border: 1px solid #ffc107;
+}
+
+#ping_card[pingState="failed"] {
+    background-color: rgba(244, 67, 54, 0.2); /* Transparent Red */
+    border: 1px solid #f44336;
+}
+
+/* Card Labels */
+#ping_card QLabel {
+    color: #e0e0e0;
+}
+
+/* Customizing Scrollbar just for ping area to match dark theme */
+#ping_scroll_area QScrollBar:vertical {
+    border: none;
+    background: #1e1e2f;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+    border-radius: 5px;
+}
+
+#ping_scroll_area QScrollBar::handle:vertical {
+    background: #4da3ff;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+#ping_scroll_area QScrollBar::add-line:vertical,
+#ping_scroll_area QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+/* =========================================
+   EXTRACTED INLINE STYLES
+========================================= */
+
+#row_count_label {
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+#server_label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#ping_cards_widget {
+    background-color: transparent;
+}
